@@ -1,0 +1,50 @@
+[
+  {
+    "transactionId": "txn_aea0c775-72c5-417f-8eda-700b07b7bd02",
+    "userId": "123",
+    "amount": 100000,
+    "location": "India",
+    "timestamp": "2025-08-12T16:36:27.349Z",
+    "violations": [
+      "High amount from foreign location",
+      "Round amount divisible by 1000"
+    ],
+    "detectedAt": "2025-08-12T16:36:45.068Z"
+  },
+  {
+    "transactionId": "txn_9b811985-b780-4f69-a51b-4d8742e84885",
+    "userId": "123",
+    "amount": 6000,
+    "location": "India",
+    "timestamp": "2025-08-12T17:38:30.854Z",
+    "violations": [
+      "High amount from foreign location",
+      "Round amount divisible by 1000"
+    ],
+    "detectedAt": "2025-08-12T17:38:30.910Z"
+  },
+  {
+    "transactionId": "txn_578bb53e-2409-4073-a9f4-4c8d1e4bea93",
+    "userId": "1234",
+    "amount": 6000,
+    "location": "India",
+    "timestamp": "2025-08-12T17:39:17.762Z",
+    "violations": [
+      "High amount from foreign location",
+      "Round amount divisible by 1000"
+    ],
+    "detectedAt": "2025-08-12T17:39:17.784Z"
+  },
+  {
+    "transactionId": "txn_2c7e4017-15ef-4b81-a012-7d2bd7538fb6",
+    "userId": "user_1",
+    "amount": 6000,
+    "location": "India",
+    "timestamp": "2025-08-13T03:15:05.951Z",
+    "violations": [
+      "High amount from foreign location",
+      "Round amount divisible by 1000"
+    ],
+    "detectedAt": "2025-08-13T03:15:06.083Z"
+  }
+]
